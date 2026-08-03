@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Restaurant Le Délice - Menu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- En-tête du restaurant -->
+    <header class="header">
+      <div class="header-content">
+        <img
+          src="./riz_gras.jpeg"
+          alt="Logo Restaurant Le Délice"
+          class="logo-restaurant"
+        />
+
+        <div class="header-text">
+          <h1 class="nom-restaurant">Restaurant <span>Le Délice</span></h1>
+
+          <p class="slogan">Saveurs authentiques du Togo</p>
+
+          <p class="adresse">
+            📍 Boulevard de la République, Lomé | 📞 +228 22 45 67 89
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation des catégories -->
+    <nav class="navigation">
+      <a href="#entrees" class="nav-link">Entrées</a>
+      <a href="#plats" class="nav-link">Plats Principaux</a>
+      <a href="#desserts" class="nav-link">Desserts</a>
+      <a href="#boissons" class="nav-link">Boissons</a>
+    </nav>
+
+    <!-- Menu principal -->
+    <main class="menu-container">
+      <!-- Section Entrées -->
+      <section id="entrees" class="categorie">
+        <h2 class="titre-categorie">Entrées</h2>
+
+        <div class="plat">
+          <div class="plat-info">
+            <h3 class="nom-plat">Salade Togolaise</h3>
+            <p class="description">
+              Salade fraîche avec tomates, concombres, avocat et vinaigrette
+              maison
+            </p>
+          </div>
+          <span class="prix">2 500 FCFA</span>
+        </div>
+
+        <div class="plat">
+          <div class="plat-info">
+            <h3 class="nom-plat">Accras de Poisson</h3>
+            <p class="description">
+              Beignets de poisson épicés servis avec sauce pimentée
+            </p>
+          </div>
+          <span class="prix">3 000 FCFA</span>
+        </div>
+
+        <div class="plat">
+          <div class="plat-info">
+            <h3 class="nom-plat">Soupe de Légumes</h3>
+            <p class="description">Soupe maison aux légumes frais du marché</p>
+          </div>
+          <span class="prix">2 000 FCFA</span>
+        </div>
+      </section>
+
+      <!-- Section Plats Principaux (en grille) -->
+      <section id="plats" class="categorie">
+        <h2 class="titre-categorie">🍛 Plats Principaux</h2>
+
+        <div class="plats-grid">
+          <!-- Plat 1 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/fufu.jpeg" alt="Fufu avec Sauce Arachide" />
+              <span class="badge-special">⭐ Spécial</span>
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Fufu avec Sauce Arachide</h3>
+              <p class="description-carte">
+                Spécialité togolaise : fufu accompagné de sauce d'arachide et
+                viande de bœuf
+              </p>
+              <div class="prix-carte">4 500 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Plat 2 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/riz.jpeg" alt="Riz Sauce Tomate" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Riz Sauce Tomate</h3>
+              <p class="description-carte">
+                Riz parfumé avec sauce tomate maison, poulet grillé et légumes
+              </p>
+              <div class="prix-carte">4 000 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Plat 3 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/poisson.jpeg" alt="Poisson Braisé" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Poisson Braisé</h3>
+              <p class="description-carte">
+                Poisson frais braisé servi avec attiéké et piment
+              </p>
+              <div class="prix-carte">5 000 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Plat 4 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/poulet_yassa.jpeg" alt="Poulet Yassa" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Poulet Yassa</h3>
+              <p class="description-carte">
+                Poulet mariné aux oignons et citron, accompagné de riz blanc
+              </p>
+              <div class="prix-carte">4 500 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Plat 5 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/riz_gras.jpeg" alt="Riz Gras" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Riz Gras</h3>
+              <p class="description-carte">
+                Riz cuisiné avec légumes, viande et épices traditionnelles
+              </p>
+              <div class="prix-carte">4 200 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Plat 6 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/grillade.jpeg" alt="Grillades Mixtes" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Grillades Mixtes</h3>
+              <p class="description-carte">
+                Assortiment de viandes grillées avec frites et salade
+              </p>
+              <div class="prix-carte">5 500 FCFA</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Desserts (en grille) -->
+      <section id="desserts" class="categorie">
+        <h2 class="titre-categorie">🍰 Desserts</h2>
+
+        <div class="plats-grid">
+          <!-- Dessert 1 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img
+                src="./images/salade.jpeg"
+                alt="Salade de Fruits Tropicaux"
+              />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Salade de Fruits Tropicaux</h3>
+              <p class="description-carte">
+                Mangue, ananas, papaye et banane fraîche
+              </p>
+              <div class="prix-carte">2 000 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Dessert 2 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/gateau.jpeg" alt="Gâteau au Chocolat" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Gâteau au Chocolat</h3>
+              <p class="description-carte">
+                Moelleux au chocolat avec crème chantilly
+              </p>
+              <div class="prix-carte">2 500 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Dessert 3 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/glace.jpeg" alt="Glace Artisanale" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Glace Artisanale</h3>
+              <p class="description-carte">
+                Vanille, chocolat ou coco (3 boules)
+              </p>
+              <div class="prix-carte">1 500 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Dessert 4 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/tiramisu.jpeg" alt="Tiramisu" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Tiramisu</h3>
+              <p class="description-carte">
+                Dessert italien classique au café et mascarpone
+              </p>
+              <div class="prix-carte">3 000 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Dessert 5 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/tarte.jpeg" alt="Tarte au Citron" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Tarte au Citron</h3>
+              <p class="description-carte">
+                Tarte meringuée au citron vert acidulé
+              </p>
+              <div class="prix-carte">2 800 FCFA</div>
+            </div>
+          </div>
+
+          <!-- Dessert 6 -->
+          <div class="carte-plat">
+            <div class="image-plat">
+              <img src="./images/creme.jpeg" alt="Crème Brûlée" />
+            </div>
+            <div class="contenu-plat">
+              <h3 class="nom-plat-carte">Crème Brûlée</h3>
+              <p class="description-carte">
+                Crème onctueuse à la vanille avec caramel croustillant
+              </p>
+              <div class="prix-carte">2 700 FCFA</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Boissons -->
+      <section id="boissons" class="categorie">
+        <h2 class="titre-categorie">🥤 Boissons</h2>
+
+        <div class="boissons-grid">
+          <div class="boisson">
+            <h4>Jus Naturels</h4>
+            <ul>
+              <li>Jus d'Orange <span>1 000 FCFA</span></li>
+              <li>Jus d'Ananas <span>1 000 FCFA</span></li>
+              <li>Jus de Bissap <span>800 FCFA</span></li>
+              <li>Jus de Gingembre <span>800 FCFA</span></li>
+            </ul>
+          </div>
+
+          <div class="boisson">
+            <h4>Boissons Chaudes</h4>
+            <ul>
+              <li>Café <span>500 FCFA</span></li>
+              <li>Thé <span>500 FCFA</span></li>
+              <li>Chocolat Chaud <span>800 FCFA</span></li>
+            </ul>
+          </div>
+
+          <div class="boisson">
+            <h4>Boissons Fraîches</h4>
+            <ul>
+              <li>Eau Minérale <span>500 FCFA</span></li>
+              <li>Coca-Cola <span>700 FCFA</span></li>
+              <li>Fanta <span>700 FCFA</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Informations supplémentaires -->
+      <section class="infos-supplementaires">
+        <h3>ℹ️ Informations Pratiques</h3>
+        <div class="info-grid">
+          <div class="info-box">
+            <h4>🕐 Horaires</h4>
+            <p>Lundi - Samedi: 11h - 23h</p>
+            <p>Dimanche: 12h - 22h</p>
+          </div>
+
+          <div class="info-box">
+            <h4>💳 Paiements</h4>
+            <p>Espèces</p>
+            <p>Mobile Money</p>
+            <p>Cartes bancaires</p>
+          </div>
+
+          <div class="info-box">
+            <h4>🚗 Services</h4>
+            <p>Livraison à domicile</p>
+            <p>Commande à emporter</p>
+            <p>Réservation de tables</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+      <p>&copy; 2026 Restaurant Le Délice - Tous droits réservés</p>
+      <p>Suivez-nous sur Facebook | Instagram | Twitter</p>
+    </footer>
+  </body>
+</html>
